@@ -1,0 +1,828 @@
+// Dear Data - roblox sessions
+
+String[] data = {
+  "1,22/10/2026,Arsenal,16:45,45 Minutes,7/10,Shooter",
+  "2,22/10/2026,Tria.OS,19:30,1 Hour,9/10,Parkour",
+  "3,23/10/2026,Blox Fruits,18:00,30 Minutes,4/10,RPG",
+  "4,23/10/2026,Flood Escape 2,22:00,1h 30 Mins,10/10,Parkour",
+  "5,24/10/2026,DOORS,14:20,2 Hours,9/10,Horror",
+  "6,25/10/2026,Dandy's World,11:00,20 Minutes,2/10,Survival",
+  "7,25/10/2026,Piggy,15:00,3 Hours,10/10,Horror",
+  "8,25/10/2026,Tower Defense Simulator,17:30,2 Hours,8/10,Strategy",
+  "9,26/10/2026,Obby Duels,19:00,45 Minutes,6/10,Parkour",
+  "10,26/10/2026,Jailbreak,20:00,30 Minutes,6/10,Action",
+  "11,27/10/2026,Illegal Soccer,11:00,1 Hour,7/10,Sports & Racing",
+  "12,27/10/2026,Flee the Facility,16:15,30 Minutes,3/10,Survival",
+  "13,28/10/2026,Death order: Simon Says,13:00,40 Minutes,8/10,Survival",
+  "14,28/10/2026,Wall hop Battles,14:00,1 Hour,7/10,Parkour",
+  "15,29/10/2026,Murder Mystery 2,12:00,20 Minutes,1/10,Survival",
+  "16,29/10/2026,Loomian Legacy,12:30,50 Minutes,5/10,RPG",
+  "17,30/10/2026,Eviction Notice,12:15,35 Minutes,6/10,Party & Casual",
+  "18,30/10/2026,Prison Life,19:15,1 Hour,7/10,Action",
+  "19,30/10/2026,Outlaster,22:00,1 Hr 30 Mins,8/10,Party & Casual",
+  "20,31/10/2026,Grow a Garden,9:00,20 Minutes,1/10,Simulation",
+  "21,31/10/2026,Taxi Boss,10:30,55 Minutes,6/10,Simulation",
+  "22,31/10/2026,Obby Royale,16:30,40 Minutes,3/10,Parkour",
+  "23,01/11/2026,Ninja Legends,10:00,30 Minutes,5/10,Simulation",
+  "24,01/11/2026,Telepathy,18:20,40 Minutes,7/10,Party & Casual",
+  "25,02/11/2026,Total Roblox Drama,19:30,1 Hr 15 Mins,7/10,Party & Casual",
+  "26,04/11/2026,Death in the Box,15:15,45 Minutes,8/10,Survival",
+  "27,04/11/2026,Game of Life,19:10,1 Hour,5/10,Strategy",
+  "28,07/11/2026,The Crusher (Obby Game),1:00,20 Minutes,4/10,Parkour",
+  "29,07/11/2026,Eternal Towers of Hell,1:30,30 Minutes,6/10,Parkour",
+  "30,07/11/2026,Expedition Antarctica,15:10,1 Hour,7/10,Adventure",
+  "31,08/11/2026,Jujutsu Shenanigans,8:30,45 Minutes,7/10,Action",
+  "32,08/11/2026,Funky Friday,10:00,1 Hr 30 Mins,8/10,Action",
+  "33,08/11/2026,Anime Expeditions,18:30,2 Hours,9/10,Strategy",
+  "34,09/11/2026,Egg Farm Simulator,12:15,15 Minutes,2/10,Simulation",
+  "35,09/11/2026,Monopoly,16:20,2 Hours,8/10,Strategy",
+  "36,09/11/2026,Bedwars,19:40,2 Hrs 30 Mins,10/10,Action",
+  "37,11/11/2026,Bubble Gum Simulator,2:30,20 Minutes,3/10,Simulation",
+  "38,11/11/2026,Throw Food For Animals,10:30,15 Minutes,2/10,Simulation",
+  "39,11/11/2026,Racket Rivals,12:15,45 Minutes,6/10,Sports & Racing",
+  "40,11/11/2026,Restaurant Tycoon 3,14:20,1 Hour,7/10,Simulation",
+  "41,12/11/2026,Bro VS Bro,13:10,1 Hr 15 Mins,8/10,Party & Casual",
+  "42,12/11/2026,Machine Party,16:15,1 Hour,8/10,Action",
+  "43,12/11/2026,Together,19:00,30 Minutes,4/10,Parkour",
+  "44,12/11/2026,Ball Knowledge,22:15,20 Minutes,3/10,Party & Casual",
+  "45,13/11/2026,Master's Difficulty Chart Obby,2:00,20 Minutes,5/10,Parkour",
+  "46,13/11/2026,Find The Country,9:30,10 Minutes,1/10,Party & Casual",
+  "47,13/11/2026,Hot Potato,11:30,45 Minutes,7/10,Party & Casual",
+  "48,13/11/2026,Build An Anime Character,13:45,15 Minutes,2/10,Party & Casual",
+  "49,14/11/2026,Ragdoll Soccer,10:30,1 Hr 15 Mins,9/10,Sports & Racing",
+  "50,14/11/2026,RoChess!,12:15,20 Minutes,4/10,Strategy",
+  "51,14/11/2026,LOCOficcial!,13:45,15 Minutes,4/10,Strategy",
+  "52,14/11/2026,Ludo Classic,16:30,45 Minutes,7/10,Strategy",
+  "53,15/11/2026,Metro Tycoon,1:30,30 Minutes,5/10,Simulation",
+  "54,15/11/2026,Do Not Stop,10:00,15 Minutes,2/10,Survival",
+  "55,15/11/2026,RIVALS,12:00,1 Hour,7/10,Shooter",
+  "56,15/11/2026,Phantom Forces,14:00,50 Minutes,6/10,Shooter",
+  "57,16/11/2026,Blue Lock Rivals,11:15,10 Minutes,2/10,Sports & Racing",
+  "58,16/11/2026,RoWorld,12:15,30 Minutes,5/10,Strategy",
+  "59,16/11/2026,Saber Simulator,14:50,25 Minutes,5/10,Simulation",
+  "60,16/11/2026,Forsaken,20:00,45 Minutes,6/10,Survival",
+  "61,17/11/2026,Mad city,2:30,1 Hour,7/10,Action",
+  "62,17/11/2026,STAND OUT,10:15,15 Minutes,3/10,RPG",
+  "63,17/11/2026,Sol's RNG,12:45,5 Minutes,1/10,Simulation",
+  "64,17/11/2026,MIC UP,19:45,2 Hours,9/10,Social",
+  "65,18/11/2026,Emergency Hamburg,3:00,20 Minutes,3/10,Roleplay and Avatar sim",
+  "66,18/11/2026,Bad Business,12:00,40 Minutes,6/10,Shooter",
+  "67,18/11/2026,Terminal,13:10,50 Minutes,7/10,Puzzle",
+  "68,18/11/2026,Notoriety,14:45,25 Minutes,3/10,Shooter",
+  "69,19/11/2026,Global Anarchy,12:30,1 Hour,7/10,Shooter",
+  "70,19/11/2026,Krillion,14:00,1 Hour,8/10,Entertainment",
+  "71,19/11/2026,Steal a Vault!,15:00,20 Minutes,3/10,Simulation",
+  "72,19/11/2026,Build An Anime Character,16:00,30 Minutes,5/10,Party & Casual",
+  "73,20/11/2026,Phenom,9:20,40 Minutes,6/10,Sports & Racing",
+  "74,20/11/2026,Realistic Ragdoll MMA,13:45,1 Hr 20 Mins,8/10,Action",
+  "75,20/11/2026,Guess the rarest word,15:30,25 Minutes,4/10,Party & Casual",
+  "76,20/11/2026,Flat the Mountain,17:00,35 Minutes,5/10,Simulation",
+  "77,21/11/2026,Steal a Ninja Egg,14:20,15 Minutes,4/10,Simulation",
+  "78,21/11/2026,Ninjitsu: Master of Elements,14:50,20 Minutes,4/10,RPG",
+  "79,21/11/2026,Jump To Steal Anime!,16:45,10 Minutes,1/10,Simulation",
+  "80,21/11/2026,Project Slayers 2,18:10,1 Hour,6/10,RPG",
+  "81,22/11/2026,In This World,7:00,1 Hr 10 Mins,7/10,Simulation",
+  "82,22/11/2026,Half Punch,8:30,45 Minutes,5/10,Action",
+  "83,22/11/2026,Doodle World,10:45,1 Hr 45 Mins,9/10,RPG",
+  "84,22/11/2026,Tales Of Tanorio,13:00,1 Hour,8/10,RPG",
+  "85,23/11/2026,THE PHONE,2:20,20 Minutes,3/10,Survival",
+  "86,23/11/2026,Clean The Ballpit!,8:40,50 Minutes,6/10,Simulation",
+  "87,23/11/2026,Wings Fight,12:50,35 Minutes,4/10,Action",
+  "88,23/11/2026,BloxNG,15:30,1 Hour,7/10,Simulation",
+  "89,24/11/2026,Anime Crusaders X,11:10,1 Hr 30 Mins,8/10,Strategy",
+  "90,24/11/2026,Chase a Storm!,13:40,20 Minutes,4/10,Survival",
+  "91,24/11/2026,Sonic Speed Simulator,16:50,1 Hr 45 Mins,9/10,Simulation",
+  "92,24/11/2026,Tower Defense X,19:00,2 Hrs,9/10,Strategy",
+  "93,25/11/2026,Super Power Training Simulator,3:40,20 Minutes,3/10,Simulation",
+  "94,25/11/2026,Toilet Tower Defense,12:50,10 Minutes,1/10,Strategy",
+  "95,25/11/2026,Dream.exe,14:00,25 Minutes,3/10,Survival",
+  "96,25/11/2026,Barber Empire,22:10,30 Minutes,4/10,Simulation",
+  "97,26/11/2026,Dungeon Heroes,13:10,1 Hour,6/10,RPG",
+  "98,26/11/2026,Underground: Victoria,17:00,1 Hour,7/10,Simulation",
+  "99,26/11/2026,Basketball Duels,20:00,25 Minutes,5/10,Sports & Racing",
+  "100,26/11/2026,Dragon Adventures,21:30,30 Minutes,6/10,RPG"
+};
+
+String[] genres = {
+  "Simulation", "Strategy", "Party & Casual", "Action", "Survival", "RPG", "Parkour", "Shooter",
+  "Sports & Racing", "Horror", "Adventure", "Social", "Roleplay and Avatar sim", "Puzzle", "Entertainment"
+};
+
+color[] colours = {
+  #E2C044, #2E4FA3, #F26CA7, #F49D37, #6E8B3D, #8E5DB5, #2BA6C8, #D7263D,
+  #3BB273, #3B3355, #8C5A3C, #17BEBB, #C490D1, #A23B72, #FF8C61
+};
+
+color paper = #F4ECDD;
+color ink = #2B2A33;
+
+int n;
+int[] num, minutes, sat, genre, startMin;
+String[] date, game, startTime;
+float[] size, spiralX, spiralY, islandX, islandY;
+
+int view = 1;
+int highlight = -1;
+int hovered = -1;
+
+// stats
+int totalMinutes = 0;
+float averageSat = 0;
+int longest = 0;
+int[] genreCount = new int[genres.length];
+float[] genreSat = new float[genres.length];
+
+float[] boxX = new float[genres.length];
+float[] boxY = new float[genres.length];
+float[] keyX = new float[genres.length];
+float[] keyY = new float[genres.length];
+
+
+void setup() {
+  size(1280, 760);
+  textFont(createFont("Arial", 14));
+  loadData();
+  spiralLayout();
+  islandLayout();
+}
+
+void draw() {
+  background(paper);
+  findHovered();
+  drawTitle();
+  if (view == 1) {
+    drawSpiral();
+  } else {
+    drawIslands();
+  }
+  drawKey();
+  if (hovered != -1) {
+    drawInfoBox(hovered);
+  }
+}
+
+
+// data
+
+void loadData() {
+  n = data.length;
+  num = new int[n];
+  minutes = new int[n];
+  sat = new int[n];
+  genre = new int[n];
+  startMin = new int[n];
+  date = new String[n];
+  game = new String[n];
+  startTime = new String[n];
+  size = new float[n];
+  spiralX = new float[n];
+  spiralY = new float[n];
+  islandX = new float[n];
+  islandY = new float[n];
+
+  for (int i = 0; i < n; i++) {
+    String[] row = split(data[i], ',');
+    num[i] = int(row[0]);
+    date[i] = row[1];
+    game[i] = row[2];
+    startTime[i] = row[3];
+    minutes[i] = getMinutes(row[4]);
+    sat[i] = int(split(row[5], '/')[0]);
+    genre[i] = getGenre(row[6]);
+
+    String[] time = split(startTime[i], ':');
+    startMin[i] = int(time[0]) * 60 + int(time[1]);
+
+    size[i] = map(minutes[i], 5, 180, 9, 17);
+
+    totalMinutes = totalMinutes + minutes[i];
+    averageSat = averageSat + sat[i];
+    genreCount[genre[i]]++;
+    genreSat[genre[i]] = genreSat[genre[i]] + sat[i];
+    if (minutes[i] > minutes[longest]) {
+      longest = i;
+    }
+  }
+  averageSat = averageSat / n;
+}
+
+int getMinutes(String text) {
+  text = text.toLowerCase().replace("h", " h");
+  String[] parts = splitTokens(text, " ");
+  int total = 0;
+  int number = 0;
+  for (int i = 0; i < parts.length; i++) {
+    if (parts[i].startsWith("h")) {
+      total = total + number * 60;
+    } else if (parts[i].startsWith("m")) {
+      total = total + number;
+    } else {
+      number = int(parts[i]);
+    }
+  }
+  return total;
+}
+
+int getGenre(String name) {
+  for (int g = 0; g < genres.length; g++) {
+    if (genres[g].equals(name)) {
+      return g;
+    }
+  }
+  println("Unknown genre: " + name);
+  return genres.length - 1;
+}
+
+
+// spiral
+
+void spiralLayout() {
+  int x = 0;
+  int y = 0;
+  int direction = 0;   // 0 right, 1 down, 2 left, 3 up
+  int lineLength = 1;
+  int steps = 0;
+  int turns = 0;
+
+  for (int i = 0; i < n; i++) {
+    spiralX[i] = 435 + x * 62;
+    spiralY[i] = 401 + y * 62;
+
+    if (direction == 0) x++;
+    if (direction == 1) y++;
+    if (direction == 2) x--;
+    if (direction == 3) y--;
+    steps++;
+
+    if (steps == lineLength) {
+      steps = 0;
+      direction++;
+      if (direction == 4) direction = 0;
+      turns++;
+      if (turns % 2 == 0) lineLength++;
+    }
+  }
+}
+
+void drawSpiral() {
+  stroke(ink, 90);
+  strokeWeight(1);
+  for (int i = 1; i < n; i++) {
+    line(spiralX[i - 1], spiralY[i - 1], spiralX[i], spiralY[i]);
+  }
+
+  for (int i = 0; i < n; i++) {
+    if (highlight == -1 || highlight == genre[i]) {
+      drawGlyph(i, spiralX[i], spiralY[i], 1, true);
+    } else {
+      noStroke();
+      fill(ink, 60);
+      ellipse(spiralX[i], spiralY[i], 8, 8);
+    }
+  }
+
+  drawNote("Session 1 is in the middle and the sessions spiral outwards in the order I played them.");
+}
+
+
+// genre islands
+
+void islandLayout() {
+  for (int g = 0; g < genres.length; g++) {
+    boxX[g] = 30 + 174 * (g % 5) + 7;
+    boxY[g] = 128 + 203 * (g / 5) + 34;
+
+    // happiest sessions go first
+    int count = 0;
+    for (int s = 10; s >= 1; s--) {
+      for (int i = 0; i < n; i++) {
+        if (genre[i] == g && sat[i] == s) {
+          islandX[i] = boxX[g] + 18 + (count % 5) * 31;
+          islandY[i] = boxY[g] + 18 + (count / 5) * 32;
+          count++;
+        }
+      }
+    }
+  }
+}
+
+void drawIslands() {
+  for (int g = 0; g < genres.length; g++) {
+    stroke(colours[g]);
+    strokeWeight(1.5);
+    fill(colours[g], 45);
+    int rows = (genreCount[g] + 4) / 5;
+    rect(boxX[g], boxY[g], 160, rows * 32 + 8, 10);
+
+    fill(ink);
+    textAlign(CENTER, BOTTOM);
+    textSize(14);
+    text(genres[g], boxX[g] + 80, boxY[g] - 16);
+    textSize(10);
+    String word = " sessions";
+    if (genreCount[g] == 1) word = " session";
+    float avg = round(genreSat[g] / genreCount[g] * 10) / 10.0;
+    text(genreCount[g] + word + ", avg " + avg + "/10", boxX[g] + 80, boxY[g] - 3);
+  }
+
+  for (int i = 0; i < n; i++) {
+    if (highlight == -1 || highlight == genre[i]) {
+      drawGlyph(i, islandX[i], islandY[i], 0.6, false);
+    } else {
+      noStroke();
+      fill(ink, 60);
+      ellipse(islandX[i], islandY[i], 6, 6);
+    }
+  }
+
+  drawNote("Each genre has its own box. The most satisfying sessions come first in each box.");
+}
+
+
+// glyph
+
+void drawGlyph(int i, float x, float y, float sc, boolean details) {
+  float r = size[i];
+
+  pushMatrix();
+  translate(x, y);
+  scale(sc);
+
+  fill(colours[genre[i]]);
+  stroke(ink);
+  strokeWeight(1.2);
+  drawShape(genre[i], r);
+
+  drawFace(sat[i], r * 0.55);
+
+  // dots underneath, 1 dot = 5 minutes, 12 dots in a row = 1 hour
+  noStroke();
+  fill(ink);
+  int dots = minutes[i] / 5;
+  for (int d = 0; d < dots; d++) {
+    int row = d / 12;
+    int col = d % 12;
+    ellipse(-16.5 + col * 3, r * 1.2 + 4 + row * 4, 2, 2);
+  }
+
+  if (details) {
+    // time of day line, left = midnight, right = end of the day
+    stroke(ink, 120);
+    strokeWeight(1);
+    line(-12, -26, 18, -26);
+    float sunX = map(startMin[i], 0, 1440, -12, 18);
+    if (startMin[i] >= 6 * 60 && startMin[i] < 19 * 60) {
+      stroke(#F48C06);
+      line(sunX - 5, -26, sunX + 5, -26);
+      line(sunX, -31, sunX, -21);
+      noStroke();
+      fill(#FFB703);
+      ellipse(sunX, -26, 6, 6);
+    } else {
+      noStroke();
+      fill(#4D5A9E);
+      ellipse(sunX, -26, 8, 8);
+      fill(paper);
+      ellipse(sunX + 2.5, -27.5, 6, 6);
+    }
+
+    // session number
+    fill(ink);
+    textAlign(LEFT, CENTER);
+    textSize(9);
+    text(num[i], -30, -27);
+  }
+
+  popMatrix();
+}
+
+void drawShape(int g, float r) {
+  if (g == 0) {
+    // Simulation - gear
+    rect(-r * 0.25, -r * 1.2, r * 0.5, r * 2.4);
+    rect(-r * 1.2, -r * 0.25, r * 2.4, r * 0.5);
+    ellipse(0, 0, r * 2, r * 2);
+  } else if (g == 1) {
+    // Strategy - square
+    rect(-r, -r, r * 2, r * 2);
+  } else if (g == 2) {
+    // Party & Casual - flower
+    ellipse(0, -r * 0.65, r, r);
+    ellipse(0, r * 0.65, r, r);
+    ellipse(-r * 0.65, 0, r, r);
+    ellipse(r * 0.65, 0, r, r);
+    ellipse(0, 0, r * 1.4, r * 1.4);
+  } else if (g == 3) {
+    // Action - star
+    beginShape();
+    vertex(0, -r * 1.35);
+    vertex(r * 0.45, -r * 0.45);
+    vertex(r * 1.35, 0);
+    vertex(r * 0.45, r * 0.45);
+    vertex(0, r * 1.35);
+    vertex(-r * 0.45, r * 0.45);
+    vertex(-r * 1.35, 0);
+    vertex(-r * 0.45, -r * 0.45);
+    endShape(CLOSE);
+  } else if (g == 4) {
+    // Survival - hexagon
+    beginShape();
+    vertex(r * 1.1, 0);
+    vertex(r * 0.55, r * 0.95);
+    vertex(-r * 0.55, r * 0.95);
+    vertex(-r * 1.1, 0);
+    vertex(-r * 0.55, -r * 0.95);
+    vertex(r * 0.55, -r * 0.95);
+    endShape(CLOSE);
+  } else if (g == 5) {
+    // RPG - shield
+    beginShape();
+    vertex(-r, -r);
+    vertex(r, -r);
+    vertex(r, r * 0.2);
+    vertex(0, r * 1.25);
+    vertex(-r, r * 0.2);
+    endShape(CLOSE);
+  } else if (g == 6) {
+    // Parkour - diamond
+    quad(0, -r * 1.3, r * 1.3, 0, 0, r * 1.3, -r * 1.3, 0);
+  } else if (g == 7) {
+    // Shooter - target
+    ellipse(0, 0, r * 2, r * 2);
+    line(-r, 0, -r * 0.65, 0);
+    line(r * 0.65, 0, r, 0);
+    line(0, -r, 0, -r * 0.65);
+    line(0, r * 0.65, 0, r);
+  } else if (g == 8) {
+    // Sports & Racing - ball
+    ellipse(0, 0, r * 2, r * 2);
+    noFill();
+    arc(-r * 1.35, 0, r * 1.6, r * 1.6, -0.6, 0.6);
+    arc(r * 1.35, 0, r * 1.6, r * 1.6, PI - 0.6, PI + 0.6);
+  } else if (g == 9) {
+    // Horror - ghost
+    ellipse(-r * 0.55, r * 0.85, r * 0.6, r * 0.6);
+    ellipse(0, r * 0.95, r * 0.6, r * 0.6);
+    ellipse(r * 0.55, r * 0.85, r * 0.6, r * 0.6);
+    ellipse(0, 0, r * 2, r * 2);
+  } else if (g == 10) {
+    // Adventure - mountain
+    triangle(0, -r * 1.35, -r * 1.2, r * 0.75, r * 1.2, r * 0.75);
+  } else if (g == 11) {
+    // Social - speech bubble
+    triangle(-r * 0.4, r * 0.6, -r * 0.9, r * 1.35, -r * 0.05, r * 0.8);
+    ellipse(0, 0, r * 2.1, r * 1.9);
+  } else if (g == 12) {
+    // Roleplay - heart
+    noStroke();
+    ellipse(-r * 0.5, -r * 0.3, r * 1.2, r * 1.2);
+    ellipse(r * 0.5, -r * 0.3, r * 1.2, r * 1.2);
+    triangle(-r * 1.08, -r * 0.1, r * 1.08, -r * 0.1, 0, r * 1.2);
+    stroke(ink);
+  } else if (g == 13) {
+    // Puzzle - plus
+    float w = r * 0.6;
+    float l = r * 1.1;
+    beginShape();
+    vertex(-w, -l);
+    vertex(w, -l);
+    vertex(w, -w);
+    vertex(l, -w);
+    vertex(l, w);
+    vertex(w, w);
+    vertex(w, l);
+    vertex(-w, l);
+    vertex(-w, w);
+    vertex(-l, w);
+    vertex(-l, -w);
+    vertex(-w, -w);
+    endShape(CLOSE);
+  } else {
+    // Entertainment - tv
+    line(0, -r * 0.9, -r * 0.5, -r * 1.4);
+    line(0, -r * 0.9, r * 0.5, -r * 1.4);
+    rect(-r * 1.1, -r * 0.9, r * 2.2, r * 1.8, r * 0.3);
+  }
+}
+
+
+// faces
+
+void drawFace(int s, float fr) {
+  if (s <= 3) {
+    fill(#9DBFE6);
+  } else if (s <= 6) {
+    fill(#F3E3A4);
+  } else {
+    fill(#FFC928);
+  }
+  stroke(ink);
+  strokeWeight(1);
+  ellipse(0, 0, fr * 2, fr * 2);
+
+  float ex = fr * 0.35;
+  float ey = -fr * 0.15;
+  float my = fr * 0.35;
+
+  // eyes
+  if (s == 1) {
+    line(-ex - fr * 0.12, ey - fr * 0.1, -ex + fr * 0.1, ey);
+    line(-ex + fr * 0.1, ey, -ex - fr * 0.12, ey + fr * 0.1);
+    line(ex + fr * 0.12, ey - fr * 0.1, ex - fr * 0.1, ey);
+    line(ex - fr * 0.1, ey, ex + fr * 0.12, ey + fr * 0.1);
+  } else if (s == 7) {
+    noFill();
+    arc(-ex, ey + fr * 0.05, fr * 0.3, fr * 0.25, PI, TWO_PI);
+    arc(ex, ey + fr * 0.05, fr * 0.3, fr * 0.25, PI, TWO_PI);
+  } else if (s == 9) {
+    noStroke();
+    fill(#E63946);
+    ellipse(-ex - fr * 0.07, ey - fr * 0.05, fr * 0.2, fr * 0.2);
+    ellipse(-ex + fr * 0.07, ey - fr * 0.05, fr * 0.2, fr * 0.2);
+    triangle(-ex - fr * 0.17, ey, -ex + fr * 0.17, ey, -ex, ey + fr * 0.18);
+    ellipse(ex - fr * 0.07, ey - fr * 0.05, fr * 0.2, fr * 0.2);
+    ellipse(ex + fr * 0.07, ey - fr * 0.05, fr * 0.2, fr * 0.2);
+    triangle(ex - fr * 0.17, ey, ex + fr * 0.17, ey, ex, ey + fr * 0.18);
+  } else if (s == 10) {
+    fill(#FF9F1C);
+    strokeWeight(0.6);
+    quad(-ex, ey - fr * 0.25, -ex + fr * 0.15, ey, -ex, ey + fr * 0.25, -ex - fr * 0.15, ey);
+    quad(ex, ey - fr * 0.25, ex + fr * 0.15, ey, ex, ey + fr * 0.25, ex - fr * 0.15, ey);
+  } else {
+    noStroke();
+    fill(ink);
+    ellipse(-ex, ey, fr * 0.26, fr * 0.32);
+    ellipse(ex, ey, fr * 0.26, fr * 0.32);
+  }
+
+  // mouth
+  stroke(ink);
+  strokeWeight(1);
+  noFill();
+  if (s == 1) {
+    fill(#6B2B2B);
+    arc(0, my + fr * 0.22, fr * 0.8, fr * 0.6, PI, TWO_PI, CHORD);
+  } else if (s == 2 || s == 3) {
+    arc(0, my + fr * 0.25, fr * 0.8, fr * 0.5, PI + 0.3, TWO_PI - 0.3);
+  } else if (s == 4) {
+    arc(0, my + fr * 0.2, fr * 0.7, fr * 0.3, PI + 0.4, TWO_PI - 0.4);
+  } else if (s == 5) {
+    line(-fr * 0.3, my, fr * 0.3, my);
+  } else if (s == 6) {
+    arc(0, my - fr * 0.2, fr * 0.75, fr * 0.4, 0.4, PI - 0.4);
+  } else if (s == 7) {
+    arc(0, fr * 0.1, fr * 0.95, fr * 0.6, 0.3, PI - 0.3);
+  } else {
+    fill(255);
+    arc(0, fr * 0.15, fr * 1.05, fr * 0.8, 0, PI, CHORD);
+  }
+
+  // tears
+  noStroke();
+  fill(#5DADE2);
+  if (s == 1) {
+    rect(-ex - fr * 0.08, ey + fr * 0.12, fr * 0.16, fr * 0.7);
+    rect(ex - fr * 0.08, ey + fr * 0.12, fr * 0.16, fr * 0.7);
+  } else if (s == 2) {
+    ellipse(ex, ey + fr * 0.4, fr * 0.2, fr * 0.3);
+  }
+}
+
+
+// title and key
+
+void drawTitle() {
+  fill(ink);
+  textAlign(LEFT, BASELINE);
+  textSize(28);
+  text("Dear Data: 100 Roblox Sessions", 30, 50);
+  textSize(13);
+  float avg = round(averageSat * 10) / 10.0;
+  text("22 Oct - 26 Nov 2026   |   " + formatTime(totalMinutes) + " played in total   |   average satisfaction " + avg + "/10", 30, 74);
+
+  drawButton("1  Spiral", 30, 88, 100, view == 1);
+  drawButton("2  Genre Islands", 138, 88, 140, view == 2);
+}
+
+void drawButton(String label, float x, float y, float w, boolean selected) {
+  stroke(ink);
+  strokeWeight(1);
+  if (selected) {
+    fill(ink);
+  } else {
+    fill(255);
+  }
+  rect(x, y, w, 26, 13);
+  if (selected) {
+    fill(255);
+  } else {
+    fill(ink);
+  }
+  textAlign(CENTER, CENTER);
+  textSize(13);
+  text(label, x + w / 2, y + 12);
+}
+
+void drawNote(String note) {
+  fill(ink);
+  textAlign(LEFT, BASELINE);
+  textSize(12);
+  text(note, 30, 748);
+}
+
+void drawKey() {
+  float x = 920;
+  fill(255, 252, 245);
+  stroke(ink, 120);
+  strokeWeight(1);
+  rect(x, 20, 340, 720, 10);
+
+  fill(ink);
+  textAlign(LEFT, BASELINE);
+  textSize(16);
+  text("How to read a glyph", x + 18, 50);
+
+  drawGlyph(82, x + 80, 130, 1.6, true);
+
+  fill(ink);
+  textSize(11);
+  textAlign(LEFT, TOP);
+  text("colour + shape = genre", x + 150, 70);
+  text("size = how long I played", x + 150, 88);
+  text("dots = minutes played", x + 150, 106);
+  text("(1 dot = 5 min, full row = 1 hour)", x + 150, 120);
+  text("face = satisfaction", x + 150, 138);
+  text("sun / moon on the line = start time", x + 150, 156);
+  text("(left = midnight, right = 11:59pm)", x + 150, 170);
+  text("number = session number", x + 150, 188);
+
+  // satisfaction scale
+  textAlign(LEFT, BASELINE);
+  textSize(16);
+  text("Satisfaction", x + 18, 240);
+  for (int s = 1; s <= 10; s++) {
+    float fx = x + 33 + 30.4 * (s - 1);
+    pushMatrix();
+    translate(fx, 267);
+    drawFace(s, 11);
+    popMatrix();
+    fill(ink);
+    textAlign(CENTER, TOP);
+    textSize(10);
+    text(s, fx, 283);
+  }
+
+  // genres
+  fill(ink);
+  textAlign(LEFT, BASELINE);
+  textSize(16);
+  text("Genres", x + 18, 330);
+  textSize(10);
+  text("click to highlight", x + 230, 330);
+
+  for (int g = 0; g < genres.length; g++) {
+    float gx = x + 18 + 152 * (g % 2);
+    float gy = 345 + 22 * (g / 2);
+    keyX[g] = gx;
+    keyY[g] = gy;
+
+    if (highlight == g) {
+      noStroke();
+      fill(colours[g], 60);
+      rect(gx - 4, gy - 2, 150, 20, 5);
+    }
+    pushMatrix();
+    translate(gx + 8, gy + 8);
+    fill(colours[g]);
+    stroke(ink);
+    strokeWeight(1);
+    drawShape(g, 6);
+    popMatrix();
+
+    fill(ink);
+    textAlign(LEFT, CENTER);
+    textSize(11);
+    String name = genres[g];
+    if (name.equals("Roleplay and Avatar sim")) name = "Roleplay / Avatar";
+    text(name, gx + 22, gy + 7);
+    textAlign(RIGHT, CENTER);
+    text("x" + genreCount[g], gx + 140, gy + 7);
+  }
+
+  // fun facts
+  int happiest = 0;
+  for (int g = 0; g < genres.length; g++) {
+    if (genreCount[g] >= 2 && genreSat[g] / genreCount[g] > genreSat[happiest] / genreCount[happiest]) {
+      happiest = g;
+    }
+  }
+  float happyAvg = round(genreSat[happiest] / genreCount[happiest] * 10) / 10.0;
+
+  fill(ink);
+  textAlign(LEFT, BASELINE);
+  textSize(16);
+  text("Fun facts", x + 18, 560);
+  textSize(11);
+  textAlign(LEFT, TOP);
+  text("- Longest session: " + game[longest] + " (" + formatTime(minutes[longest]) + ")", x + 18, 573);
+  text("- Most played genre: " + genres[0] + " (" + genreCount[0] + " sessions)", x + 18, 591);
+  text("- Happiest genre: " + genres[happiest] + " (avg " + happyAvg + "/10)", x + 18, 609);
+  text("- Total time: " + formatTime(totalMinutes), x + 18, 627);
+
+  // controls
+  textSize(10);
+  text("SPACE or 1 / 2 = change view\nhover = details   |   click key = highlight genre\nS = save picture", x + 18, 686);
+}
+
+void drawInfoBox(int i) {
+  float w = 230;
+  float h = 128;
+  float x = mouseX + 15;
+  float y = mouseY + 15;
+  if (x + w > width) x = mouseX - w - 15;
+  if (y + h > height) y = mouseY - h - 15;
+
+  fill(255);
+  stroke(ink);
+  strokeWeight(1);
+  rect(x, y, w, h, 8);
+  noStroke();
+  fill(colours[genre[i]]);
+  rect(x, y, 8, h, 8, 0, 0, 8);
+
+  pushMatrix();
+  translate(x + w - 30, y + 30);
+  drawFace(sat[i], 18);
+  popMatrix();
+
+  fill(ink);
+  textAlign(LEFT, TOP);
+  textSize(15);
+  text(game[i], x + 18, y + 10, w - 70, 40);
+  textSize(11);
+  text("Session " + num[i] + "   " + date[i], x + 18, y + 52);
+  text("Started at " + startTime[i], x + 18, y + 68);
+  text("Played for " + formatTime(minutes[i]), x + 18, y + 84);
+  text("Satisfaction: " + sat[i] + "/10", x + 18, y + 100);
+  text("Genre: " + genres[genre[i]], x + 18, y + 114);
+}
+
+
+// controls
+
+void findHovered() {
+  hovered = -1;
+  for (int i = 0; i < n; i++) {
+    if (view == 1 && dist(mouseX, mouseY, spiralX[i], spiralY[i]) < size[i] + 4) {
+      hovered = i;
+    }
+    if (view == 2 && dist(mouseX, mouseY, islandX[i], islandY[i]) < size[i] * 0.6 + 4) {
+      hovered = i;
+    }
+  }
+}
+
+String formatTime(int mins) {
+  if (mins < 60) return mins + " min";
+  if (mins % 60 == 0) return (mins / 60) + "h";
+  return (mins / 60) + "h " + (mins % 60) + "m";
+}
+
+void keyPressed() {
+  if (key == ' ') {
+    if (view == 1) {
+      view = 2;
+    } else {
+      view = 1;
+    }
+  }
+  if (key == '1') view = 1;
+  if (key == '2') view = 2;
+  if (key == 's' || key == 'S') saveFrame("dear-data-####.png");
+}
+
+void mousePressed() {
+  if (mouseY > 88 && mouseY < 114) {
+    if (mouseX > 30 && mouseX < 130) view = 1;
+    if (mouseX > 138 && mouseX < 278) view = 2;
+  }
+
+  for (int g = 0; g < genres.length; g++) {
+    if (mouseX > keyX[g] - 4 && mouseX < keyX[g] + 146 && mouseY > keyY[g] - 2 && mouseY < keyY[g] + 18) {
+      if (highlight == g) {
+        highlight = -1;
+      } else {
+        highlight = g;
+      }
+      return;
+    }
+  }
+
+  if (hovered != -1) {
+    if (highlight == genre[hovered]) {
+      highlight = -1;
+    } else {
+      highlight = genre[hovered];
+    }
+  }
+}
